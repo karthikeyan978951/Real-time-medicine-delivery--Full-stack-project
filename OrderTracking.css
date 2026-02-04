@@ -1,0 +1,142 @@
+.tracking-container {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tracking-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #eee;
+}
+
+.tracking-header h2 {
+  margin: 0;
+  color: #333;
+  font-size: 24px;
+}
+
+.tracking-loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 16px;
+  color: #666;
+}
+
+.map-container {
+  margin-bottom: 30px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tracking-details {
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.tracking-details h3 {
+  margin-top: 20px;
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 18px;
+}
+
+.tracking-details h3:first-child {
+  margin-top: 0;
+}
+
+.partner-info {
+  background: white;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.partner-info p {
+  margin: 8px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.partner-info strong {
+  color: #333;
+  margin-right: 10px;
+}
+
+.timeline {
+  position: relative;
+  padding: 20px 0;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 20px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #ddd;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 20px;
+  margin-left: 60px;
+  padding: 15px;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.timeline-marker {
+  position: absolute;
+  left: -46px;
+  top: 20px;
+  width: 20px;
+  height: 20px;
+  background: white;
+  border: 3px solid #ddd;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.timeline-item.completed .timeline-marker {
+  background: #32CD32;
+  border-color: #32CD32;
+}
+
+.timeline-content p {
+  margin: 0;
+  color: #333;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .tracking-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .timeline {
+    padding-left: 10px;
+  }
+
+  .timeline::before {
+    left: 10px;
+  }
+
+  .timeline-item {
+    margin-left: 50px;
+  }
+
+  .timeline-marker {
+    left: -38px;
+  }
+}
